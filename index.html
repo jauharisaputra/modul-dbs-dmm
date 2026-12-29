@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
 <title>Modul DMM dan DBS</title>
-<meta name="claude:search" content="Modul ajar berbahasa Indonesia tentang Disciple Making Movements (DMM) dan Discovery Bible Study (DBS). Pengunjung mempelajari tujuh langkah DBS dengan timer, mencoba simulasi pelipatgandaan, berlatih dengan kisah badai, menyusun jadwal seminar, mengisi lembar komitmen, dan membuka mode presentasi. Bergambar sawah saat fajar dengan warna kuning, hijau dan merah. Nama lain: pemuridan, pendalaman Alkitab penemuan, bahan seminar.">
+<meta name="claude:search" content="Modul ajar berbahasa Indonesia tentang Disciple Making Movements (DMM) dan Discovery Bible Study (DBS). Pengunjung mempelajari tujuh langkah DBS dengan timer, mencoba simulasi pelipatgandaan, berlatih dengan kisah badai, menyusun jadwal seminar, mengisi lembar komitmen, mencetak modul atau lembar kerja di kertas A4, dan membuka mode presentasi. Bergambar sawah saat fajar dengan warna kuning, hijau dan merah. Nama lain: pemuridan, pendalaman Alkitab penemuan, bahan seminar.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gabarito:wght@600;800&display=swap">
 <style>
@@ -40,7 +40,7 @@ input,textarea,select{font:16px Figtree,sans-serif;color:var(--ink);background:v
 .rays{animation:spin 90s linear infinite;transform-origin:600px 250px}.sw use{animation:sway 4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}.sw use:nth-child(2n){animation-delay:-2s}.glow{animation:glow 3s ease-in-out infinite}.bird{animation:fly 38s linear infinite}
 nav{position:sticky;top:0;z-index:5;background:var(--leaf);color:#fff;overflow-x:auto;display:flex;padding:0 max(3vw,8px)}nav a{flex:none;padding:14px 12px;font-weight:600;font-size:15px;text-decoration:none}nav a:hover{text-decoration:underline}
 </style>
-<header class="hero"><div class="txt"><div class="in"><h1>Menemukan firman, menaati, lalu membagikannya</h1><p>Modul ajar Discovery Bible Study (DBS) dan Disciple Making Movements (DMM) untuk seminar, kelas pemuridan, dan kelompok kecil.</p><div class="row"><button class="main" data-deck>Mulai presentasi</button><a class="btn" href="#langkah">Pelajari 7 langkah</a></div></div></div>
+<header class="hero"><div class="txt"><div class="in"><h1>Menemukan firman, menaati, lalu membagikannya</h1><p>Modul ajar Discovery Bible Study (DBS) dan Disciple Making Movements (DMM) untuk seminar, kelas pemuridan, dan kelompok kecil.</p><div class="row"><button class="main" data-deck>Mulai presentasi</button><a class="btn" href="#langkah">Pelajari 7 langkah</a><button type="button" data-cetak="modul">Cetak modul</button></div></div></div>
 <svg viewBox="0 0 1200 540" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Tujuh orang duduk melingkar di tikar mengelilingi Alkitab terbuka, di tengah sawah saat fajar">
 <g class="rays" fill="var(--orb)" opacity=".35"><path d="M600 250 540-450h120zM600 250 1300 190v120zM600 250 540 950h120zM600 250-100 190v120zM600 250 1050-290l90 90zM600 250 1140 700l-90 90zM600 250 60 700l90 90zM600 250 150-290l-90 90z"/></g><circle cx="600" cy="250" r="118" fill="var(--orb)"/>
 <g class="bird" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"><path d="M-60 90q12-14 24 0 12-14 24 0M-110 122q10-12 20 0 10-12 20 0"/></g>
@@ -77,12 +77,12 @@ nav{position:sticky;top:0;z-index:5;background:var(--leaf);color:#fff;overflow-x
 
 <style>.ag{display:grid;gap:4px}.ag div{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:center}.ag span{position:relative}.ag i{display:block;height:8px;background:#e2582f;border-radius:9px;margin-top:4px}.ag b{font-variant-numeric:tabular-nums}#ses h3{display:inline;font-size:21px}</style>
 <section class="band" id="sesi"><div class="in"><h2>Delapan sesi yang siap diajarkan</h2><p>Setiap sesi kira-kira 45–60 menit. Urutannya diringkas dari garis besar pelatihan 12 sesi, lalu dilengkapi tujuan, kegiatan, dan tugas.</p><div id="ses"></div>
-<h3 style="font-size:30px;margin-top:48px">Susun jadwal seminar</h3><div class="two"><div><p>Pilih durasi dan jam mulai. Jadwalnya dihitung otomatis.</p><div class="row" id="fmt"></div><label style="display:block;margin:18px 0;max-width:200px">Jam mulai<input type="time" id="jam" value="08:30"></label><h3>Yang perlu disiapkan</h3><ul><li>Alkitab, minimal dua terjemahan</li><li>Lembar kerja dan pena untuk setiap peserta</li><li>Kursi yang dapat dibentuk melingkar</li><li>Satu fasilitator terlatih untuk setiap 2–3 kelompok</li></ul><button id="cpa">Salin jadwal</button></div><div class="ag" id="ag"></div></div></div></section>
+<h3 style="font-size:30px;margin-top:48px">Susun jadwal seminar</h3><div class="two"><div><p>Pilih durasi dan jam mulai. Jadwalnya dihitung otomatis.</p><div class="row" id="fmt"></div><label style="display:block;margin:18px 0;max-width:200px">Jam mulai<input type="time" id="jam" value="08:30"></label><h3>Yang perlu disiapkan</h3><ul><li>Alkitab, minimal dua terjemahan</li><li>Lembar kerja dan pena untuk setiap peserta</li><li>Kursi yang dapat dibentuk melingkar</li><li>Satu fasilitator terlatih untuk setiap 2–3 kelompok</li></ul><div class="row"><button id="cpa">Salin jadwal</button><button type="button" data-cetak="jadwal">Cetak jadwal</button></div></div><div class="ag" id="ag"></div></div></div></section>
 
 <style>.ps{columns:3 260px;column-gap:40px;list-style:none;padding:0;margin:20px 0 0}.ps li{break-inside:avoid}.ps label{display:flex;gap:12px;padding:9px 0;align-items:flex-start;min-height:44px;cursor:pointer}.ps input{width:22px;height:22px;flex:none;margin:2px 0;accent-color:#c8361a}.ps small{display:block;font-size:14px}.ps input:checked+span{opacity:.65;text-decoration:line-through}</style>
 <section class="band mist" id="bacaan"><div class="in"><h2>Dari Penciptaan sampai Kenaikan Yesus</h2><p>Satu bacaan untuk satu pertemuan. Centang yang sudah dibahas; tandanya tersimpan di peramban ini. <b id="pc"></b></p><div class="row" id="pf"></div><ul class="ps" id="ps"></ul></div></section>
 
-<section class="band" id="lembar"><div class="in"><h2>Lembar kerja peserta</h2><p>Isi setelah pembacaan, lalu salin ke WhatsApp atau dokumen Anda. Isinya tidak dikirim ke mana pun.</p><form id="f" class="two"><div class="pad"><label for="l1">Bacaan hari ini</label><input id="l1" value="Markus 4:35–41"><label for="l2">Yang saya temukan tentang Allah</label><textarea id="l2" rows="3"></textarea><label for="l3">Yang saya temukan tentang manusia</label><textarea id="l3" rows="3"></textarea></div><div class="pad"><label for="l4">Saya akan… (apa, kapan, dengan siapa)</label><textarea id="l4" rows="3"></textarea><label for="l5">Saya akan membagikannya kepada</label><input id="l5"><label for="l6">Kebutuhan yang bisa kami bantu</label><input id="l6"><div class="row" style="margin-top:12px"><button class="main">Salin isian</button><button type="button" id="cpk">Salin lembar kosong</button></div><p id="msg" role="status" class="small"></p><textarea id="fall" rows="6" hidden aria-label="Teks untuk disalin manual"></textarea></div></form></div></section>
+<section class="band" id="lembar"><div class="in"><h2>Lembar kerja peserta</h2><p>Isi setelah pembacaan, lalu salin ke WhatsApp atau dokumen Anda. Bisa juga dicetak; bagian yang kosong menjadi garis untuk ditulisi. Isinya tidak dikirim ke mana pun.</p><form id="f" class="two"><div class="pad"><label for="l1">Bacaan hari ini</label><input id="l1" value="Markus 4:35–41"><label for="l2">Yang saya temukan tentang Allah</label><textarea id="l2" rows="3"></textarea><label for="l3">Yang saya temukan tentang manusia</label><textarea id="l3" rows="3"></textarea></div><div class="pad"><label for="l4">Saya akan… (apa, kapan, dengan siapa)</label><textarea id="l4" rows="3"></textarea><label for="l5">Saya akan membagikannya kepada</label><input id="l5"><label for="l6">Kebutuhan yang bisa kami bantu</label><input id="l6"><div class="row" style="margin-top:12px"><button class="main">Salin isian</button><button type="button" id="cpk">Salin lembar kosong</button><button type="button" data-cetak="lembar">Cetak lembar</button></div><p id="msg" role="status" class="small"></p><textarea id="fall" rows="6" hidden aria-label="Teks untuk disalin manual"></textarea></div></form></div></section>
 
 <section class="band green" id="bijak"><div class="in"><h2>Hal yang perlu dijaga</h2><div class="two"><div><p><b>Undangan harus jujur.</b> Katakan sejak awal bahwa ini kelompok membaca Alkitab. Semua orang bebas menolak atau berhenti.</p><p><b>Bantuan tidak bersyarat.</b> Menolong orang tidak boleh bergantung pada kesediaannya ikut.</p><p><b>Anak dan remaja.</b> Libatkan orang tua dan jalankan aturan perlindungan anak dari lembaga Anda.</p></div><div><p><b>Cepat bukan tujuan.</b> Kelompok yang bertambah cepat tetap perlu ajaran yang sehat, pendampingan, dan hubungan dengan gereja.</p><p><b>DBS tidak menggantikan semuanya.</b> Pengajaran, konseling, dan penggembalaan tetap diperlukan. Rujuk masalah berat kepada orang yang kompeten.</p></div></div></div></section>
 
@@ -99,6 +99,30 @@ nav{position:sticky;top:0;z-index:5;background:var(--leaf);color:#fff;overflow-x
 .on h2,.on p,.on li{animation:up .6s backwards}.on p,.on li{animation-delay:.2s}.on li:nth-child(2){animation-delay:.35s}.on li:nth-child(3){animation-delay:.5s}.on li:nth-child(4){animation-delay:.65s}@keyframes up{from{opacity:0;transform:translateY(24px)}}.on .gr{animation:grow 1.1s backwards;transform-box:fill-box;transform-origin:50% 100%}.on .gr:nth-of-type(2){animation-delay:.4s}.on .gr:nth-of-type(3){animation-delay:.8s}@keyframes grow{from{transform:scale(0)}}
 #nt{background:var(--mist);padding:14px 6vw;max-height:26vh;overflow:auto}#bar{display:flex;gap:8px;align-items:center;padding:8px max(2vw,10px);background:var(--bg);color:var(--ink)}#bar span{margin:auto;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}#bar button{padding:10px 14px;font-size:15px}@media(max-width:520px){#fs{display:none}#bar button{padding:8px}#bar{gap:5px}}
 </style>
+<!-- Versi cetak: #cetak diisi oleh skrip saat mencetak. Gaya di #gc juga dipakai oleh berkas unduhan. -->
+<style id="gc">
+@page{size:A4;margin:16mm 15mm 18mm;@bottom-right{content:counter(page);font:9pt Figtree,sans-serif;color:#10332a}}
+#cetak{color:#10332a;background:#fff;font:10.5pt/1.45 Figtree,system-ui,sans-serif}
+#cetak *{box-sizing:border-box}
+#cetak h1,#cetak h2,#cetak h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.15;color:#10332a;break-after:avoid;text-wrap:balance}
+#cetak h1{font-size:25pt;font-weight:800;margin:0 0 3mm}#cetak h2{font-size:17pt;font-weight:800;margin:0 0 3.5mm;padding-bottom:1.5mm;border-bottom:1.5pt solid #b93016}#cetak h3{font-size:12.5pt;font-weight:600;margin:0 0 1.5mm}
+#cetak p{margin:0 0 2mm;max-width:none;orphans:3;widows:3}#cetak ul,#cetak ol{margin:0 0 2mm;padding-left:5mm}#cetak li{margin:0 0 1mm;break-inside:avoid}#cetak a{color:inherit;text-decoration:none}
+#cetak .bag{margin:0 0 9mm}#cetak .bag.baru{break-before:page}#cetak .utuh{break-inside:avoid}
+#cetak .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 8mm;break-inside:avoid}
+#cetak .fix{display:block}#cetak .fix p{break-inside:avoid}
+#cetak .blok{break-inside:avoid;border-top:.75pt solid #9db8a4;padding:3mm 0 1.5mm}#cetak h2+.blok{border-top:0;padding-top:0}#cetak .blok h3 span{font:600 10.5pt Figtree,sans-serif;color:#b93016}
+#cetak table{width:100%;border-collapse:collapse;margin:0 0 5mm}#cetak td{border-bottom:.75pt solid #9db8a4;padding:1.6mm 2mm 1.6mm 0;vertical-align:top}#cetak tr{break-inside:avoid}#cetak td:first-child{width:18mm;font-weight:700}#cetak td:last-child{width:22mm;text-align:right}
+#cetak .baca{columns:2;column-gap:8mm;list-style:none;padding:0}#cetak .baca li{position:relative;padding:0 0 0 7mm;margin:0 0 2.6mm}#cetak .baca li::before{content:"";position:absolute;left:0;top:.6mm;width:4mm;height:4mm;border:1pt solid #10332a}#cetak .baca small{display:block;font-size:9.5pt}
+#cetak .isi{break-inside:avoid;margin:0 0 5mm}#cetak .isi b{display:block}#cetak .garis{height:9mm;border-bottom:.75pt solid #55756a}#cetak .teks{white-space:pre-wrap;overflow-wrap:anywhere;padding:1.5mm 0;border-bottom:.75pt solid #55756a}
+#cetak .url{display:block;font-size:8.5pt;overflow-wrap:anywhere}#cetak .kecil,#cetak .small{font-size:9.5pt}
+</style>
+<style>
+#cetak{display:none}
+@media print{:root{color-scheme:light!important}html,body{background:#fff!important;overflow:visible!important;height:auto!important}body>*:not(#cetak){display:none!important}#cetak{display:block}}
+#pc-info{position:fixed;z-index:30;left:12px;right:12px;bottom:12px;max-width:560px;margin:auto;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 8px 30px #0005}#pc-info[hidden]{display:none}
+</style>
+<div id="cetak" lang="id"></div>
+<div id="pc-info" role="status" hidden><p id="pc-teks"></p><div class="row"><button type="button" class="main" id="pc-unduh">Unduh versi cetak</button><button type="button" id="pc-tutup">Tutup</button></div></div>
 <div id="deck" role="dialog" aria-modal="true" aria-label="Mode presentasi" hidden><div id="sl"></div><div id="nt" hidden></div><div id="bar"><button id="cl">Tutup</button><button id="nb" aria-pressed="false">Catatan</button><button id="fs">Layar penuh</button><span id="no"></span><button id="pv" aria-label="Slide sebelumnya">Kembali</button><button id="nx" class="main" aria-label="Slide berikutnya">Lanjut</button></div></div>
 
 <script>{
@@ -143,7 +167,7 @@ $('ses').innerHTML=M.map((m,i)=>`<details${i?'':' open'}><summary><h3>Sesi ${i+1
 const A={'90 menit':[[10,'Pembukaan dan perkenalan'],[15,'Apa itu DBS dan DMM'],[40,'Praktik DBS ringkas'],[15,'Bahas pengalaman kelompok'],[10,'“Saya akan…” dan doa']],'Setengah hari':[[15,'Pembukaan'],[30,'Mengapa murid yang memuridkan'],[25,'Mendengar dan orang damai'],[60,'Praktik DBS lengkap'],[15,'Istirahat'],[25,'Bahas pengalaman dan kiat fasilitator'],[40,'Bergiliran memfasilitasi'],[30,'Rencana 30 hari dan doa']],'Sehari penuh':[[20,'Pembukaan'],[45,'Mengapa murid yang memuridkan'],[35,'Mengasihi Allah dalam keseharian'],[15,'Istirahat'],[45,'Mendengar dan orang damai'],[60,'Praktik DBS lengkap'],[60,'Makan siang'],[30,'Kiat fasilitator'],[50,'Bergiliran memfasilitasi'],[15,'Istirahat'],[25,'Ketaatan dan saling menopang'],[20,'Rencana 30 hari dan doa']]};
 let fm='Setengah hari';$('fmt').innerHTML=Object.keys(A).map(k=>`<button data-k="${k}">${k}</button>`).join('');
 const hm=m=>String(Math.floor(m/60)%24).padStart(2,'0')+'.'+String(m%60).padStart(2,'0');
-const agr=()=>{const[h,m]=($('jam').value||'08:30').split(':').map(Number);let c=h*60+m;const r=A[fm].map(([d,n])=>{const o=[hm(c),n,d];c+=d;return o});return[r,hm(c)]};
+const agr=(f=fm)=>{const[h,m]=($('jam').value||'08:30').split(':').map(Number);let c=h*60+m;const r=A[f].map(([d,n])=>{const o=[hm(c),n,d];c+=d;return o});return[r,hm(c)]};
 const ag=()=>{const[r,e]=agr();$('ag').innerHTML=r.map(x=>`<div><b>${x[0]}</b><span>${x[1]}<i style="width:${x[2]/60*100}%"></i></span><span>${x[2]} mnt</span></div>`).join('')+`<div><b>${e}</b><span>Selesai</span><span></span></div>`;[...$('fmt').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===fm))};
 $('fmt').onclick=e=>{const b=e.target.closest('button');if(b){fm=b.dataset.k;ag()}};$('jam').addEventListener('input',ag);ag();
 /* bacaan */
@@ -156,6 +180,45 @@ const F=['Semua','Perjanjian Lama','Perjanjian Baru'];$('pf').innerHTML=F.map((x
 const copy=async(x,b)=>{const o=b.textContent;try{await navigator.clipboard.writeText(x);b.textContent='Tersalin';$('msg').textContent='';$('fall').hidden=true}catch{$('fall').hidden=false;$('fall').value=x;$('fall').scrollIntoView({block:'center'});$('fall').select();$('msg').textContent='Salin otomatis tidak diizinkan. Salin teks di bawah ini.'}setTimeout(()=>b.textContent=o,1800)};
 const L=[['l1','Bacaan hari ini'],['l2','Yang saya temukan tentang Allah'],['l3','Yang saya temukan tentang manusia'],['l4','Saya akan (apa, kapan, dengan siapa)'],['l5','Saya akan membagikannya kepada'],['l6','Kebutuhan yang bisa kami bantu']],sheet=e=>'LEMBAR KERJA DBS\n\n'+L.map(([i,n])=>`${n}:\n${e?'____________________________':$(i).value.trim()||'-'}`).join('\n\n');
 $('f').onsubmit=e=>{e.preventDefault();copy(sheet(0),e.submitter||$('f').querySelector('.main'))};$('cpk').onclick=e=>copy(sheet(1),e.currentTarget);$('cpa').onclick=e=>{const[r,x]=agr();copy(`Jadwal seminar DBS (${fm})\n`+r.map(a=>`${a[0]}  ${a[1]} (${a[2]} menit)`).join('\n')+`\n${x}  Selesai`,e.currentTarget)};
+/* cetak */
+const esc=x=>x.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const ambil=(q,buang='')=>{const c=document.querySelector(q).cloneNode(true);c.querySelectorAll('button,svg,input'+(buang&&','+buang)).forEach(e=>e.remove());
+c.querySelectorAll('details').forEach(d=>{const n=document.createElement('div');n.className='utuh';n.innerHTML=`<p><b>${d.querySelector('summary').innerHTML}</b><br>${d.querySelector('p').innerHTML}</p>`;d.replaceWith(n)});
+c.querySelectorAll('a[href^=http]').forEach(a=>{const u=document.createElement('span');u.className='url';u.textContent=a.getAttribute('href');a.closest('li').append(u)});
+c.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));c.querySelectorAll('[style]').forEach(e=>e.removeAttribute('style'));return c.innerHTML};
+const cBag=(isi,k='')=>`<section class="bag ${k}">${isi}</section>`;
+const cJadwal=f=>{const[r,e]=agr(f);return`<div class="utuh"><h3>${f}, mulai ${r[0][0]}</h3><table>${r.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]} menit</td></tr>`).join('')}<tr><td>${e}</td><td>Selesai</td><td></td></tr></table></div>`};
+const cSiap=()=>`<div class="utuh"><h3>Yang perlu disiapkan</h3>${document.querySelector('#sesi .two>div>ul').outerHTML}</div>`;
+/* baris kosong per isian, supaya lembar kerja pas satu halaman A4 */
+const cBaris={l1:1,l2:4,l3:4,l4:4,l5:2,l6:2};
+const cLembar=isi=>`<h2>Lembar kerja peserta</h2>`+L.map(([i,n])=>{const v=isi||i==='l1'?(isi?$(i).value:$(i).defaultValue).trim():'';return`<div class="isi"><b>${n}</b>${v?`<div class="teks">${esc(v)}</div>`:'<div class="garis"></div>'.repeat(cBaris[i])}</div>`}).join('');
+const cModul=()=>cBag(ambil('.hero .txt .in','.btn'))
++cBag(ambil('#dasar .in'))
++cBag(`<div class="utuh"><h2>${document.querySelector('#lipat h2').innerHTML}</h2><p>Contoh hitungan untuk ${$('on').textContent} periode. Satu tim memulai ${$('ok').textContent} kelompok baru per periode, atau ${$('op').textContent} kelompok memulai satu kelompok baru.</p><div class="two"><p><b>Penambahan, satu tim memulai semuanya:</b> ${$('an').textContent} kelompok</p><p><b>Pelipatgandaan, kelompok memulai kelompok:</b> ${$('mn').textContent} kelompok</p></div><p>${$('mx').textContent}</p><p class="kecil">Ini ilustrasi hitungan, bukan ramalan hasil pelayanan.</p></div>`)
++cBag(`<h2>Tujuh langkah DBS dalam 60 menit</h2>`+S.map((s,i)=>`<div class="blok"><h3>${i+1}. ${s[0]} <span>${s[1]}, ${s[2]} menit</span></h3><ul>${s[3].map(q=>`<li>${q}</li>`).join('')}</ul><p><b>Contoh ucapan pemandu:</b> “${s[4]}”</p><p>${s[5]}</p></div>`).join(''),'baru')
++cBag(ambil('#praktik .in','.row,#btx,.small').replace('<div class="two">',B.map(b=>`<p><b>${b[0]}.</b> ${b[2]}</p>`).join('')+'<div class="two">'))
++cBag(ambil('#fasilitator .in'))
++cBag(`<h2>Delapan sesi yang siap diajarkan</h2><p>${document.querySelector('#sesi .in>p').innerHTML}</p>`+M.map((m,i)=>`<div class="blok"><h3>Sesi ${i+1}. ${m[0]}</h3><div class="two"><div><p><b>Bacaan:</b> ${m[1]}</p><p><b>Tujuan:</b> ${m[2]}</p><p><b>Tugas:</b> ${m[4]}</p></div><div><b>Kegiatan</b><ol>${m[3].map(x=>`<li>${x}</li>`).join('')}</ol></div></div></div>`).join(''),'baru')
++cBag(`<h2>Pilihan jadwal seminar</h2>`+Object.keys(A).map(cJadwal).join('')+cSiap())
++cBag(`<h2>${document.querySelector('#bacaan h2').innerHTML}</h2><p>Satu bacaan untuk satu pertemuan.</p><ul class="baca">${P.map(p=>`<li>${p[1]}<small>${p[0]}</small></li>`).join('')}</ul>`,'baru')
++cBag(ambil('#bijak .in'))
++cBag(ambil('#sumber .in'))
++cBag(cLembar(0),'baru');
+const cIsi={modul:cModul,jadwal:()=>`<h2>Jadwal seminar DBS</h2>`+cJadwal(fm)+cSiap(),lembar:()=>cLembar(1)},cNama={modul:'modul-dbs-dmm',jadwal:'jadwal-seminar-dbs',lembar:'lembar-kerja-dbs'};
+/* Pilihan bertahan sampai halaman disentuh lagi, karena Chrome Android dapat menyusun ulang halaman selama pratinjau cetaknya terbuka. Ctrl+P mencetak modul lengkap. */
+let cMode='modul',cUnduh=null;const cSusun=()=>{$('cetak').innerHTML=cIsi[cMode]()};
+for(const x of['pointerdown','keydown'])addEventListener(x,()=>{cMode='modul'},true);
+addEventListener('beforeprint',cSusun);
+try{self.claude?.use?.('downloads')?.then(d=>{cUnduh=d},()=>{})}catch{}
+const cInfo=(x,b=true)=>{$('pc-teks').textContent=x;$('pc-unduh').hidden=!b;$('pc-info').hidden=false};
+let cPilih='modul';
+all('[data-cetak]').forEach(b=>b.onclick=()=>{cMode=cPilih=b.dataset.cetak;$('pc-info').hidden=true;cSusun();let ok=false;const y=()=>{ok=true;$('pc-info').hidden=true};addEventListener('beforeprint',y,{once:true});try{window.print()}catch{}
+setTimeout(()=>{if(!ok)cInfo('Kalau jendela cetak tidak muncul, unduh versi cetaknya, buka berkasnya di Chrome, lalu tekan Cetak.')},1200)});
+const cBerkas=()=>`<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>${cNama[cPilih]}</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gabarito:wght@600;800&display=swap"><style>${$('gc').textContent}
+@media screen{body{margin:0;background:#e4f3dd}#cetak{max-width:210mm;margin:auto;padding:20px 5vw 40px}#atas{position:sticky;top:0;z-index:1;padding:12px 5vw;background:#0f5a43;text-align:center}#atas button{font:600 17px system-ui,sans-serif;min-height:46px;padding:10px 28px;border:0;border-radius:99px;background:#fff;color:#10332a}}@media print{body{margin:0}#atas{display:none}}</style></head><body><div id="atas"><button onclick="print()">Cetak</button></div><div id="cetak">${cIsi[cPilih]()}</div></body></html>`;
+$('pc-unduh').onclick=async()=>{const n=cNama[cPilih]+'.html',d=cBerkas();try{if(cUnduh)await cUnduh.save({filename:n,data:d});else if(self===top){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([d],{type:'text/html'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)}else return cInfo('Unduhan belum tersedia di tampilan ini. Coba lagi sebentar lagi, atau buka halaman ini langsung di Chrome.');cInfo('Buka berkas '+n+' di Chrome, lalu tekan Cetak.',false)}catch{cInfo('Berkas belum terunduh. Tekan lagi untuk mencoba.')}};
+$('pc-tutup').onclick=()=>{$('pc-info').hidden=true};
 /* presentasi */
 const grup='<svg viewBox="0 0 560 310" aria-hidden="true"><use href="#grup" width="560" height="300"/></svg>',
 padi='<svg viewBox="0 0 400 300" aria-hidden="true"><ellipse cx="200" cy="276" rx="190" ry="24" fill="#4c2c17"/><g class="gr"><use href="#rice" x="30" y="195" width="40" height="80"/></g><g class="gr"><use href="#rice" x="110" y="115" width="80" height="160"/></g><g class="gr"><use href="#rice" x="235" y="25" width="125" height="250"/></g></svg>',
